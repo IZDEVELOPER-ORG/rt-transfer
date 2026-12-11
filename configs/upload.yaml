@@ -1,0 +1,7 @@
+# Reads <results_path>/rt_<project_id>.txt and uploads it as one Review Tool version.
+project_id: 2968
+results_path: /home/alexsh/quality-plate-classifier-advanced/results/ensemble/2968/or_voting
+version_name: quality_or_voting_advanced_091226
+version_description: quality_or_voting_advanced_091226
+is_add_empties: true
+max_attempts: 10

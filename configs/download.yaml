@@ -1,0 +1,15 @@
+# ExportImagesData. Each project is saved as <output_dir>/<project_id>.csv
+output_dir: /home/alexsh/inex_plates/projects
+projects:
+  - 2968
+
+# Minutes before a local file is downloaded again.
+# 0 downloads every run.
+cache_minutes: 0
+max_attempts: 3
+
+# ExportVersion -> <output_dir>/versions/<version_id>.csv
+versions: []
+
+# ExportEvents -> <output_dir>/version_results/<version_id>.csv
+version_results: []

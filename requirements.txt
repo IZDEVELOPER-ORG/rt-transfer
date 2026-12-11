@@ -1,0 +1,5 @@
+gevent
+grequests
+pandas<2
+PyYAML
+requests
